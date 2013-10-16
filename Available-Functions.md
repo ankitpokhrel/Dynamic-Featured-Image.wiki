@@ -11,6 +11,10 @@
 10. [dfi_get_image_caption( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#10-dfi_get_image_caption-image_url-)
 11. [dfi_get_image_caption_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#11-dfi_get_image_caption_by_id-attachment_id-)
 
+
+***
+
+
 #### 1. dfi_get_image_id( $image_url )
 Gets the attachment id of the image by its `URL`.  
 
@@ -91,8 +95,6 @@ dfi_is_attached( 57, 7 );
 
 ### Getting Image title, alt and caption attributes
 When you add an image to media library, you'll have the option to enter a title, alt text and a caption.
-
-![title, alt and caption](http://ankitpokhrel.com.np/dfi/media.png)
 
 > Title is primarily for back end use, this holds the name of your image. Giving each image a human-readable title may pay dividends when your Media Library is much larger.
 
