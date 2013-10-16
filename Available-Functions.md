@@ -101,6 +101,20 @@ $title = dfi_get_image_title( "http://example.com/wp/wp-content/uploads/2013/10/
 //Output: The image title
 ```
 
+#### 7. dfi_get_image_title_by_id( $attachment_id )
+Fetches the title for particular image by attachment id.
+
+**Params**  
+* $attachment_id (_Integer_) - The `attachment id` of the image.
+
+> This function returns `image title` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$caption = dfi_get_image_title_by_id( 57 ); 
+//Output: The image title
+```
+
 #### 8. dfi_get_image_alt( $image_url )
 Fetches the alternate text for particular image.
 
@@ -115,6 +129,20 @@ $alt = dfi_get_image_alt( "http://example.com/wp/wp-content/uploads/2013/10/imag
 //Output: The image alternate text
 ```
 
+#### 9. dfi_get_image_alt_by_id( $attachment_id )
+Fetches the alternate text for particular image by attachment id.
+
+**Params**  
+* $attachment_id (_Integer_) - The `attachment id` of the image.
+
+> This function returns `image aternate text` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$caption = dfi_get_image_alt_by_id( 57 ); 
+//Output: The image alternate text
+```
+
 #### 10. dfi_get_image_caption( $image_url )
 Fetches the caption for particular image.
 
@@ -126,5 +154,19 @@ Fetches the caption for particular image.
 **Usage**  
 ```
 $caption = dfi_get_image_caption( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+//Output: The image caption
+```
+
+#### 11. dfi_get_image_caption_by_id( $attachment_id )
+Fetches the caption for particular image by attachment id.
+
+**Params**  
+* $attachment_id (_Integer_) - The `attachment id` of the image.
+
+> This function returns `image caption` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$caption = dfi_get_image_caption_by_id( 57 ); 
 //Output: The image caption
 ```
