@@ -24,3 +24,18 @@ Gets the attachment id of the image by its `URL`.
 $attachment_id = dfi_get_image_id( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 //returns attachment id for this image
 ```
+
+#### 2. dfi_get_image_thumb( $image_url, $size = "thumbnail" )
+Fetches the image thumbnail url of specific size.
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image.
+* $size(_String_) - The required size of the image. The available values are `thumbnail` (_Default_), `medium`, `large` and `full`.
+
+> This function returns `Image URL` on success and `null` on failure.
+
+**Usage**  
+```
+$thumbnail = dfi_get_image_thumb( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg", "thumbnail" ); 
+//output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
+```
