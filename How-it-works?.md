@@ -1,1 +1,17 @@
-TODO
+### How it works?
+
+1. After successfull plugin activation go to `add` or `edit` page of posts or pages and you will notice a box for second featured image.
+
+   ![Snapshot 1](http://ankitpokhrel.com.np/dfi/snapshot_1.jpg)
+
+2. Click `Set featured image`, select required image from media popup and click `Insert into Post`.
+
+   ![Snapshot 2](http://ankitpokhrel.com.np/dfi/snapshot_2.jpg)
+
+3. Click on `Add New` to add new featured image or use `Remove` link to remove the featured image box.
+ 
+   ![Snapshot 3](http://ankitpokhrel.com.np/dfi/snapshot_3.jpg)
+
+4. After adding featured images click `publish` or `update` to save featured images.
+
+###### _Note: The featured images are only saved when you publish or update the post._
