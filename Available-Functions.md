@@ -1,1 +1,12 @@
-TODO
+#### The List of Available Helper Functions are:
+* dfi_get_image_id( $image_url )
+* dfi_get_image_thumb( $image_url, $size = "thumbnail" )
+* dfi_get_image_url( $attachment_id, $size = "full" )
+* dfi_get_image_title( $image_url )
+* dfi_get_image_title_by_id( $attachment_id )
+* dfi_get_image_caption( $image_url )
+* dfi_get_image_caption_by_id( $attachment_id )
+* dfi_get_image_alt( $image_url )
+* dfi_get_image_alt_by_id( $attachment_id )
+* dfi_get_post_attachment_ids( $post_id )
+* dfi_is_attached( $attachment_id, $post_id )
