@@ -1,5 +1,3 @@
-### How it works?
-
 1. After successfull plugin activation go to `add` or `edit` page of posts or pages and you will notice a box for second featured image.
 
    ![Snapshot 1](http://ankitpokhrel.com.np/dfi/snapshot_1.jpg)
