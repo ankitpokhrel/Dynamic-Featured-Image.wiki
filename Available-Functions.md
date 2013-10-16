@@ -1,6 +1,6 @@
 #### The List of Available Helper Functions are:
 1. [dfi_get_image_id( $image_url )](#1-dfi_get_image_id-image_url-)
-2. dfi_get_image_thumb( $image_url, $size = "thumbnail" )
+2. [dfi_get_image_thumb( $image_url, $size = "thumbnail" )](#2-dfi_get_image_thumb-image_url-size--thumbnail-)
 3. dfi_get_image_url( $attachment_id, $size = "full" )
 4. dfi_get_post_attachment_ids( $post_id )
 5. dfi_is_attached( $attachment_id, $post_id )
