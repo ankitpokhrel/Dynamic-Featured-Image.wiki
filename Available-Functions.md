@@ -111,7 +111,7 @@ Fetches the title for particular image by attachment id.
 
 **Usage**  
 ```
-$caption = dfi_get_image_title_by_id( 57 ); 
+$title = dfi_get_image_title_by_id( 57 ); 
 //Output: The image title
 ```
 
@@ -139,7 +139,7 @@ Fetches the alternate text for particular image by attachment id.
 
 **Usage**  
 ```
-$caption = dfi_get_image_alt_by_id( 57 ); 
+$alt = dfi_get_image_alt_by_id( 57 ); 
 //Output: The image alternate text
 ```
 
