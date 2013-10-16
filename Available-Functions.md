@@ -86,3 +86,45 @@ Checks if the image is attached with the particular post.
 dfi_is_attached( 57, 7 ); 
 //output: true
 ```
+
+#### 6. dfi_get_image_title( $image_url )
+Fetches the title for particular image.
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
+
+> This function returns `image title` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$title = dfi_get_image_title( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+//Output: The image title
+```
+
+#### 8. dfi_get_image_alt( $image_url )
+Fetches the alternate text for particular image.
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
+
+> This function returns `alternate text/alt` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$alt = dfi_get_image_alt( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+//Output: The image alternate text
+```
+
+#### 10. dfi_get_image_caption( $image_url )
+Fetches the caption for particular image.
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
+
+> This function returns `image caption` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$caption = dfi_get_image_caption( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+//Output: The image caption
+```
