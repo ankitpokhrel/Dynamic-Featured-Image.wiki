@@ -4,3 +4,21 @@ Dynamic Featured Image enables the option to have MULTIPLE featured images withi
 1. Unzip and upload the `dynamic-featured-images` directory to the plugin directory (`/wp-content/plugins/`) or install it from `Plugins->Add New->Upload`
 2. Activate the plugin through the `Plugins` menu in WordPress.
 3. If you don't see new featured image box, click `Screen Options` in the upper right corner of your wordpress admin and make sure that the `Featured Image 2` box is selected.
+
+### Documentation
+* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/How-it-works%3F)
+* Retrieving images in a theme
+* Getting image title, alt and caption attributes
+* Helpers/Utility functions
+    * dfi_get_image_id( $image_url )
+    * dfi_get_image_thumb( $image_url, $size )
+    * dfi_get_image_url( $attachmentId, $size = "full" )
+    * dfi_get_image_title( $image_url )
+    * dfi_get_image_title_by_id( $attachmentId )
+    * dfi_get_image_caption( $image_url )
+    * dfi_get_image_caption_by_id( $attachmentId )
+    * dfi_get_image_alt( $image_url )
+    * dfi_get_image_alt_by_id( $attachmentId )
+    * dfi_get_post_attachment_ids( $postId )
+    * dfi_is_attached( $attachmentId, $postId )
+
