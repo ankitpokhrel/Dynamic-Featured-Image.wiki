@@ -1,12 +1,26 @@
 #### The List of Available Helper Functions are:
-* dfi_get_image_id( $image_url )
-* dfi_get_image_thumb( $image_url, $size = "thumbnail" )
-* dfi_get_image_url( $attachment_id, $size = "full" )
-* dfi_get_image_title( $image_url )
-* dfi_get_image_title_by_id( $attachment_id )
-* dfi_get_image_caption( $image_url )
-* dfi_get_image_caption_by_id( $attachment_id )
-* dfi_get_image_alt( $image_url )
-* dfi_get_image_alt_by_id( $attachment_id )
-* dfi_get_post_attachment_ids( $post_id )
-* dfi_is_attached( $attachment_id, $post_id )
+1. dfi_get_image_id( $image_url )
+2. dfi_get_image_thumb( $image_url, $size = "thumbnail" )
+3. dfi_get_image_url( $attachment_id, $size = "full" )
+4. dfi_get_image_title( $image_url )
+5. dfi_get_image_title_by_id( $attachment_id )
+6. dfi_get_image_caption( $image_url )
+7. dfi_get_image_caption_by_id( $attachment_id )
+8. dfi_get_image_alt( $image_url )
+9. dfi_get_image_alt_by_id( $attachment_id )
+10. dfi_get_post_attachment_ids( $post_id )
+11. dfi_is_attached( $attachment_id, $post_id )
+
+#### 1. dfi_get_image_id( $image_url )
+Gets the attachment id of the image by its `URL`.  
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
+
+> This function returns `attachment_id` on success and `null` on failure.
+
+**Usage**  
+```
+$attachment_id = dfi_get_image_id( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+//returns attachment id for this image
+```
