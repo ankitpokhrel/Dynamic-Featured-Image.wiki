@@ -94,9 +94,9 @@ Title is primarily for back end use, this holds the name of your image. Giving e
 
 Alt text is descriptive text that appears when you hold your mouse over an image in a web page (or when the image does not appear). Alt text is important for web site visitors with visual or audio impairments who might use special readers to explore your site, and may also be used by search engines indexing your site.
 
-The caption be displayed below the image in the viewer that appears when a visitor clicks on your gallery image to zoom.
+The caption can be displayed below the image in the viewer that appears when a visitor clicks on your gallery image to zoom.
 
-
+![title, alt and caption](http://ankitpokhrel.com.np/dfi/media.png)
 
 #### 6. dfi_get_image_title( $image_url )
 Fetches the title for particular image.
