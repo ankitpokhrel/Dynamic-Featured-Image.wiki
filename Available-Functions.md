@@ -2,14 +2,14 @@
 1. dfi_get_image_id( $image_url )
 2. dfi_get_image_thumb( $image_url, $size = "thumbnail" )
 3. dfi_get_image_url( $attachment_id, $size = "full" )
-4. dfi_get_image_title( $image_url )
-5. dfi_get_image_title_by_id( $attachment_id )
-6. dfi_get_image_caption( $image_url )
-7. dfi_get_image_caption_by_id( $attachment_id )
-8. dfi_get_image_alt( $image_url )
-9. dfi_get_image_alt_by_id( $attachment_id )
-10. dfi_get_post_attachment_ids( $post_id )
-11. dfi_is_attached( $attachment_id, $post_id )
+4. dfi_get_post_attachment_ids( $post_id )
+5. dfi_is_attached( $attachment_id, $post_id )
+6. dfi_get_image_title( $image_url )
+7. dfi_get_image_title_by_id( $attachment_id )
+8. dfi_get_image_caption( $image_url )
+9. dfi_get_image_caption_by_id( $attachment_id )
+10. dfi_get_image_alt( $image_url )
+11. dfi_get_image_alt_by_id( $attachment_id )
 
 #### 1. dfi_get_image_id( $image_url )
 Gets the attachment id of the image by its `URL`.  
@@ -53,4 +53,21 @@ Fetches the image thumbnail url of specific size by attachment id.
 ```
 $thumbnail = dfi_get_image_thumb( 57, "thumbnail" ); 
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
+```
+
+#### 4. dfi_get_post_attachment_ids( $post_id )
+Fetches all attachment ids of the image attached to this particular post.
+
+**Params**  
+* $post_id (_Integer_) - The id of the post to retrieve data from.
+
+> This function returns `array` of ids on success and `empty array` on failure.
+
+**Usage**  
+```
+$attachment_ids= dfi_get_post_attachment_ids( 57 ); 
+//output: array(0 => "5", 1 => "7")
+
+//You can get the attachment ids inside the post loop by using something like this
+$attachment_ids= dfi_get_post_attachment_ids( the_ID() ); 
 ```
