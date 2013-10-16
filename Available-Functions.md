@@ -71,3 +71,18 @@ $attachment_ids= dfi_get_post_attachment_ids( 57 );
 //You can get the attachment ids inside the post loop by using something like this
 $attachment_ids= dfi_get_post_attachment_ids( the_ID() ); 
 ```
+
+#### 5. dfi_is_attached( $attachment_id, $post_id )
+Checks if the image is attached with the particular post.
+
+**Params** 
+* $attachment_id (_Integer_) - The `attachment id` of the image. 
+* $post_id (_Integer_) - The id of the post to check.
+
+> This function returns `true` (_boolean_) if the image is attached with the post otherwise `false`.
+
+**Usage**  
+```
+dfi_is_attached( 57, 7 ); 
+//output: true
+```
