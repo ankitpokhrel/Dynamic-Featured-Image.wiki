@@ -86,17 +86,21 @@ Checks if the image is attached with the particular post.
 dfi_is_attached( 57, 7 ); 
 //output: true
 ```
+  
+***
 
 ### Getting Image title, alt and caption attributes
 When you add an image to media library, you'll have the option to enter a title, alt text and a caption.
 
-Title is primarily for back end use, this holds the name of your image. Giving each image a human-readable title may pay dividends when your Media Library is much larger.
-
-Alt text is descriptive text that appears when you hold your mouse over an image in a web page (or when the image does not appear). Alt text is important for web site visitors with visual or audio impairments who might use special readers to explore your site, and may also be used by search engines indexing your site.
-
-The caption can be displayed below the image in the viewer that appears when a visitor clicks on your gallery image to zoom.
-
 ![title, alt and caption](http://ankitpokhrel.com.np/dfi/media.png)
+
+> Title is primarily for back end use, this holds the name of your image. Giving each image a human-readable title may pay dividends when your Media Library is much larger.
+
+> Alt text is descriptive text that appears when you hold your mouse over an image in a web page (or when the image does not appear). Alt text is important for web site visitors with visual or audio impairments who might use special readers to explore your site, and may also be used by search engines indexing your site.
+
+> The caption can be displayed below the image in the viewer that appears when a visitor clicks on your gallery image to zoom.
+
+_DFI provides following set of functions for interaction with these fields._
 
 #### 6. dfi_get_image_title( $image_url )
 Fetches the title for particular image.
