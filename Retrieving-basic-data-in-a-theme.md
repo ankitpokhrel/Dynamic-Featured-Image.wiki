@@ -1,4 +1,7 @@
 ### Version 2.0.0 and above
+
+> For developers who just need attachment id check out this function: [dfi_get_post_attachment_ids( $post_id )](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#4-dfi_get_post_attachment_ids-post_id-)
+
 * To get featured images of specific post
 
 ```
