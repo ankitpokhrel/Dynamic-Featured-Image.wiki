@@ -41,6 +41,11 @@ array
       'attachment_id' => string '57' (length=2)     
   2 => ...
 ```
+_**Note: If the image is added with remote url, the attachment id will always be null.**_
+
+
+***
+
 
 ### Version 1.1.5 and below
 * To get featured images of specific post
