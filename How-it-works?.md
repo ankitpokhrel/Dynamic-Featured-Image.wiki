@@ -13,3 +13,6 @@
 4. After adding featured images click `publish` or `update` to save featured images.
 
 ###### _Note: The featured images are only saved when you publish or update the post._
+
+### For Remote Image URL
+You can add the image using the remote image url but various helper functions provided may/may not work for the image from remote url.
