@@ -31,12 +31,12 @@ if( function_exists('dfi_get_featured_images') )
 array
   0 => 
     array
-      'selected' => string 'http://your_site/upload_path/yourSelectedImage.jpg' (length=50)
+      'thumb' => string 'http://your_site/upload_path/yourSelectedImage.jpg' (length=50)
       'full' => string 'http://your_site/upload_path/yourSelectedImage_fullSize.jpg' (length=69)
       'attachment_id' => string '56' (length=2)    
   1 => 
     array
-      'selected' => string 'http://your_site/upload_path/yourSelectedImage.jpg' (length=50)
+      'thumb' => string 'http://your_site/upload_path/yourSelectedImage.jpg' (length=50)
       'full' => string 'http://your_site/upload_path/yourSelectedImage_fullSize.jpg' (length=69)
       'attachment_id' => string '57' (length=2)     
   2 => ...
