@@ -13,3 +13,4 @@ Dynamic Featured Image enables the option to have MULTIPLE featured images withi
 
 ### Other Resources
 * [DFI Blog](http://ankitpokhrel.com.np/blog/category/dynamic-featured-image/)
+* [Create a Sliding Featured Image Thumbnails in Your WordPress Theme using Dynamic Featured Image and Nivo Slider](http://ankitpokhrel.com.np/blog/sliding-featured-image-thumbnails-in-your-wordpress-theme/)
