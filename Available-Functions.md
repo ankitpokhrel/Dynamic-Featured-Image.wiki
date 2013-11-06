@@ -189,3 +189,9 @@ Fetches the caption for particular image by attachment id.
 $caption = dfi_get_image_caption_by_id( 57 ); 
 //Output: The image caption
 ```
+
+### Links
+* [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki)
+* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/How-it-works%3F)
+* [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-basic-data-in-a-theme)
+* [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
