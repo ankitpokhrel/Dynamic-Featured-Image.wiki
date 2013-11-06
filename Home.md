@@ -10,3 +10,6 @@ Dynamic Featured Image enables the option to have MULTIPLE featured images withi
 * [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-basic-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
 * [Helpers/Utility functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions)
+
+### Other Resources
+* [DFI Blog](http://ankitpokhrel.com.np/blog/category/dynamic-featured-image/)
