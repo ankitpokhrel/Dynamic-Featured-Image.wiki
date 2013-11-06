@@ -83,3 +83,9 @@ array
       'full' => string 'http://your_site/upload_path/yourSelectedImage_fullSize.jpg' (length=69)
   2 => ...
 ```
+
+### Links
+* [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki)
+* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/How-it-works%3F)
+* [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
+* [Helpers/Utility functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions)
