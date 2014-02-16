@@ -1,16 +1,16 @@
-1. After successfull plugin activation go to `add` or `edit` page of posts or pages and you will notice a box for second featured image.
+* After successfull plugin activation go to `add` or `edit` page of posts or pages and you will notice a box for second featured image.
 
 ![New featured image box](http://ankitpokhrel.com.np/dfi/screenshot-1.jpg)
 
-2. Click `Set featured image`, select required image from `Dynamic Featured Image - Media Selector` popup and click `Set Featured Image`.
+* Click `Set featured image`, select required image from `Dynamic Featured Image - Media Selector` popup and click `Set Featured Image`.
 
 ![Dynamic Featured Image Media Selector](http://ankitpokhrel.com.np/dfi/screenshot-2.jpg)
 
-3. Click on `Add New` to add new featured image or use `Remove` link to remove the featured image box.
+* Click on `Add New` to add new featured image or use `Remove` link to remove the featured image box.
 
 ![Featured Images](http://ankitpokhrel.com.np/dfi/screenshot-3.jpg)
 
-4. After adding featured images click `publish` or `update` to save featured images.
+* After adding featured images click `publish` or `update` to save featured images.
 
 ###### _Note: The featured images are only saved when you publish or update the post._
 
