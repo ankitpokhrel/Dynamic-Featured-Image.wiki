@@ -1,3 +1,7 @@
+#### Version 3 and above
+
+***
+
 * After successfull plugin activation go to `add` or `edit` page of posts or pages and you will notice a box for second featured image.
 
 ![New featured image box](http://ankitpokhrel.com.np/dfi/screenshot-1.jpg)
