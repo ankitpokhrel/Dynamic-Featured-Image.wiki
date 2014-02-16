@@ -11,7 +11,7 @@ If you need to use multiple featured images or post thumbnails at any point then
 3. If you don't see new featured image box, click `Screen Options` in the upper right corner of your wordpress admin and make sure that the `Featured Image 2` box is selected.
 
 ### Documentation
-* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/How-it-works%3F)
+* [Adding multiple featured image](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image)
 * [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-basic-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
 * [Helpers/Utility functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions)
