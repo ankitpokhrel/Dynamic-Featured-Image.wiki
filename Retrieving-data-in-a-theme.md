@@ -135,4 +135,4 @@ array
 * [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-3)
 * [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-getting-image-title-alt-and-caption-attributes)
-* [API functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions)
+* [API Functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions)
