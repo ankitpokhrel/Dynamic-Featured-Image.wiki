@@ -1,7 +1,7 @@
 #### The List of Available Helper Functions are:
 1. [get_image_id( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#1-get_image_id-image_url-)
-2. [get_image_thumb( $image_url, $size = "thumbnail" )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#2-get_image_thumb-image_url-size--thumbnail-)
-3. [get_image_url( $attachment_id, $size = "full" )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#3-get_image_url-attachment_id-size--full-)
+2. [get_image_thumb( $image_url, $size = "thumbnail" )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-2-get_image_thumb-image_url-size--thumbnail-)
+3. [get_image_url( $attachment_id, $size = "full" )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-3-get_image_url-attachment_id-size--full-)
 4. [get_post_attachment_ids( $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#4-dfi_get_post_attachment_ids-post_id-)
 5. [is_attached( $attachment_id, $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#5-is_attached-attachment_id-post_id-)
 6. [get_image_title( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#6-dfi_get_image_title-image_url-)
@@ -32,7 +32,7 @@ $attachment_id = $dynamic_featured_image -> get_image_id( "http://example.com/wp
 //returns attachment id for this image
 ```
 
-#### <a id='2'></a>2. get_image_thumb( $image_url, $size = "thumbnail" ) [2]
+#### 2. get_image_thumb( $image_url, $size = "thumbnail" )
 Fetches the image thumbnail url of specific size.
 
 **Params**  
