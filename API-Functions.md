@@ -10,7 +10,9 @@
 9. [get_image_alt_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#9-dfi_get_image_alt_by_id-attachment_id-)
 10. [get_image_caption( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#10-dfi_get_image_caption-image_url-)
 11. [get_image_caption_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#11-dfi_get_image_caption_by_id-attachment_id-)
-
+11. [get_image_description( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#10-dfi_get_image_caption-image_url-)
+12. [get_image_description_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#11-dfi_get_image_caption_by_id-attachment_id-)
+13. [get_nth_featured_image( $position, $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#11-dfi_get_image_caption_by_id-attachment_id-)
 
 ***
 
@@ -26,6 +28,7 @@ Gets the attachment id of the image by its `URL`.
 **Usage**  
 ```
 $attachment_id = $dynamic_featured_image -> get_image_id( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+
 //returns attachment id for this image
 ```
 
@@ -41,6 +44,7 @@ Fetches the image thumbnail url of specific size.
 **Usage**  
 ```
 $thumbnail = $dynamic_featured_image -> get_image_thumb( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg", "thumbnail" ); 
+
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
 ```
 
@@ -56,6 +60,7 @@ Fetches the image thumbnail url of specific size by attachment id.
 **Usage**  
 ```
 $thumbnail = $dynamic_featured_image -> get_image_thumb( 57, "thumbnail" ); 
+
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
 ```
 
@@ -88,6 +93,7 @@ Checks if the image is attached with the particular post.
 **Usage**  
 ```
 $dynamic_featured_image -> is_attached( 57, 7 ); 
+
 //output: true
 ```
   
@@ -117,6 +123,7 @@ Fetches the title for particular image.
 **Usage**  
 ```
 $title = $dynamic_featured_image -> get_image_title( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+
 //Output: The image title
 ```
 
@@ -131,6 +138,7 @@ Fetches the title for particular image by attachment id.
 **Usage**  
 ```
 $title = $dynamic_featured_image -> get_image_title_by_id( 57 ); 
+
 //Output: The image title
 ```
 
@@ -145,6 +153,7 @@ Fetches the alternate text for particular image.
 **Usage**  
 ```
 $alt = $dynamic_featured_image -> get_image_alt( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+
 //Output: The image alternate text
 ```
 
@@ -159,6 +168,7 @@ Fetches the alternate text for particular image by attachment id.
 **Usage**  
 ```
 $alt = $dynamic_featured_image -> get_image_alt_by_id( 57 ); 
+
 //Output: The image alternate text
 ```
 
@@ -173,6 +183,7 @@ Fetches the caption for particular image.
 **Usage**  
 ```
 $caption = $dynamic_featured_image -> get_image_caption( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+
 //Output: The image caption
 ```
 
@@ -187,11 +198,59 @@ Fetches the caption for particular image by attachment id.
 **Usage**  
 ```
 $caption = $dynamic_featured_image -> get_image_caption_by_id( 57 ); 
+
 //Output: The image caption
+```
+
+#### 12. get_image_description( $image_url )
+Fetches the caption for particular image.
+
+**Params**  
+* $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
+
+> This function returns `image description` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$description = $dynamic_featured_image -> get_image_description( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+
+//Output: The image description
+```
+
+#### 13. get_image_description_by_id( $attachment_id )
+Fetches the caption for particular image by attachment id.
+
+**Params**  
+* $attachment_id (_Integer_) - The `attachment id` of the image.
+
+> This function returns `image description` (_String_) on success and `null` on failure.
+
+**Usage**  
+```
+$description = $dynamic_featured_image -> get_image_description_by_id( 57 ); 
+
+//Output: The image description
+```
+
+#### 14. get_nth_featured_image( $position, $post_id = null )
+Fetches the information of nth featured image of particular post
+
+**Params**  
+* $position (_Integer_) - `nth` image which information is needed. Starts from 2.
+* $post_id (_Integer_) - `id` of the post to fetch the information from.
+
+> This function returns `image data` (_Array_) on success and `null` on failure.
+
+**Usage**  
+```
+//get the 1st dynamic featured image from 5th post
+$nth_image = $dynamic_featured_image -> get_nth_featured_image( 2, 5 );
+ 
+//Output: Array with image data
 ```
 
 ### Links
 * [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-3)
 * [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image)
-* [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-basic-data-in-a-theme)
+* [Retrieving data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
