@@ -14,8 +14,8 @@ If you need to use multiple featured images or post thumbnails at any point then
 * [Adding multiple featured image](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image)
 * [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#getting-image-title-alt-and-caption-attributes)
-* [Helpers/Utility functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions)
-* [Ver. 2 Documentation](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions-for-Ver.-2-and-below)
+* [API functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions)
+* [Ver. 2 Documentation](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-2)
 
 ### Other Resources
 * [DFI Blog](http://ankitpokhrel.com.np/blog/category/dynamic-featured-image/)
