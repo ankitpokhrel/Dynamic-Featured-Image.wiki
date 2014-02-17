@@ -22,7 +22,7 @@
 If you need to add images from the remote url you need to switch back to ver. 2.0.2 . There is no such feature in ver. 3.0.0 and above.
 
 ### Links
-* [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-3)
+* [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki)
 * [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-basic-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
 * [Helpers/Utility functions](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions)
