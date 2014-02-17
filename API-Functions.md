@@ -17,7 +17,7 @@
 ***
 
 
-#### 1. get_image_id( $image_url ) [1]
+#### <a name='1'></a>1. get_image_id( $image_url )
 Gets the attachment id of the image by its `URL`.  
 
 **Params**  
@@ -32,7 +32,7 @@ $attachment_id = $dynamic_featured_image -> get_image_id( "http://example.com/wp
 //returns attachment id for this image
 ```
 
-#### 2. get_image_thumb( $image_url, $size = "thumbnail" ) [2]
+#### <a name='2'></a>2. get_image_thumb( $image_url, $size = "thumbnail" ) [2]
 Fetches the image thumbnail url of specific size.
 
 **Params**  
