@@ -192,6 +192,6 @@ $caption = dfi_get_image_caption_by_id( 57 );
 
 ### Links
 * [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki)
-* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/How-it-works%3F)
+* [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image-in-Ver.-2-and-below)
 * [Retrieving basic data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-data-in-a-theme)
 * [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#getting-image-title-alt-and-caption-attributes)
