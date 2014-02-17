@@ -25,7 +25,7 @@ if( function_exists('dfi_get_featured_images') )
 ?>
 ```
 
-* The data is returned as an array that contain selected image, full size url of the selected image, attachment id, image name and extension.
+* The data is returned as an array that contain selected image, full size url of the selected image and attachment id.
 
 ```
 array
