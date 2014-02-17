@@ -16,9 +16,8 @@
 
 ***
 
-
-#### <a name='1'></a>1. get_image_id( $image_url )
-Gets the attachment id of the image by its `URL`.  
+#### 1. get_image_id( $image_url )
+Gets attachment id of an image by its `URL`.  
 
 **Params**  
 * $image_url (_String_) - The `URL` of the full size image whose attachment_id is required.
@@ -233,7 +232,7 @@ $description = $dynamic_featured_image -> get_image_description_by_id( 57 );
 ```
 
 #### 14. get_nth_featured_image( $position, $post_id = null )
-Fetches the information of nth featured image of particular post
+Fetches information of nth featured image of a particular post.
 
 **Params**  
 * $position (_Integer_) - `nth` image which information is needed. Starts from 2.
