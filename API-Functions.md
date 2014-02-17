@@ -253,4 +253,4 @@ $nth_image = $dynamic_featured_image -> get_nth_featured_image( 2, 5 );
 * [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-3)
 * [How it works?](/ankitpokhrel/Dynamic-Featured-Image/wiki/Adding-Multiple-Featured-Image)
 * [Retrieving data in a theme](/ankitpokhrel/Dynamic-Featured-Image/wiki/Retrieving-data-in-a-theme)
-* [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/Available-Functions#wiki-getting-image-title-alt-and-caption-attributes)
+* [Getting image title, alt and caption attributes](/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-getting-image-title-alt-and-caption-attributes)
