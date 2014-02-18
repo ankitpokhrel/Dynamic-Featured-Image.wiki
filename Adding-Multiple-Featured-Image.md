@@ -8,7 +8,7 @@
 
 * Click `Set featured image`, select required image from `Dynamic Featured Image - Media Selector` popup and click `Set Featured Image`.
 
-![Dynamic Featured Image Media Selector](http://ankitpokhrel.com.np/dfi/screenshot-2.jpg)
+![Dynamic Featured Image Media Selector](http://ankitpokhrel.com.np/dfi/screenshot-2.png)
 
 * Click on `Add New` to add new featured image or use `Remove` link to remove the featured image box.
 
