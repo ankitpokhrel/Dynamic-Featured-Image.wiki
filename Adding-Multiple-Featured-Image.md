@@ -12,7 +12,7 @@
 
 * Click on `Add New` to add new featured image or use `Remove` link to remove the featured image box.
 
-![Featured Images](http://ankitpokhrel.com.np/dfi/screenshot-3.png)
+![Featured Images](http://ankitpokhrel.com.np/dfi/screenshot-3.png)  
 ![Featured Images](http://ankitpokhrel.com.np/dfi/screenshot-4.png)
 
 * After adding featured images click `publish` or `update` to save featured images.
