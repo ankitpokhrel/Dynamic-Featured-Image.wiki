@@ -48,7 +48,7 @@ $thumbnail = $dynamic_featured_image -> get_image_thumb( "http://example.com/wp/
 ```
 
 #### 3. get_image_url( $attachment_id, $size = "full" )
-Fetches the image thumbnail url of specific size by attachment id.
+Fetches the image url of specific size by attachment id.
 
 **Params**  
 * $attachment_id (_Integer_) - The `attachment id` of the image.
