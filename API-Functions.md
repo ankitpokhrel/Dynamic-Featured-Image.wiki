@@ -58,7 +58,7 @@ Fetches the image thumbnail url of specific size by attachment id.
 
 **Usage**  
 ```
-$thumbnail = $dynamic_featured_image -> get_image_thumb( 57, "thumbnail" ); 
+$thumbnail = $dynamic_featured_image -> get_image_url( 57, "thumbnail" ); 
 
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
 ```
