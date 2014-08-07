@@ -13,6 +13,7 @@
 12. [get_image_description( $image_url )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-12-get_image_description-image_url-)
 13. [get_image_description_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-13-get_image_description_by_id-attachment_id-)
 14. [get_nth_featured_image( $position, $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki-14-get_nth_featured_image-position-post_id--null-)
+15. [get_all_featured_images( $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API-Functions#wiki)
 
 ***
 
@@ -240,10 +241,18 @@ Fetches information of nth featured image of a particular post.
 
 > This function returns `image data` (_Array_) on success and `null` on failure.
 
+#### 15. get_all_featured_images( $post_id )
+Fetches all featured image including the default WordPress one from particular post.
+
+**Params**  
+* $post_id (_Integer_) - `id` of the post to fetch the information from.
+
+> This function returns `image data` (_Array_) on success and `empty array` on failure.
+
 **Usage**  
 ```
-//get the 1st dynamic featured image from 5th post
-$nth_image = $dynamic_featured_image -> get_nth_featured_image( 2, 5 );
+//get all featured image from 5th post
+$nth_image = $dynamic_featured_image -> get_all_featured_image( 5 );
  
 //Output: Array with image data
 ```
