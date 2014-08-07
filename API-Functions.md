@@ -252,7 +252,7 @@ Fetches all featured image including the default WordPress one from particular p
 **Usage**  
 ```
 //get all featured image from 5th post
-$nth_image = $dynamic_featured_image -> get_all_featured_image( 5 );
+$nth_image = $dynamic_featured_image -> get_all_featured_images( 5 );
  
 //Output: Array with image data
 ```
