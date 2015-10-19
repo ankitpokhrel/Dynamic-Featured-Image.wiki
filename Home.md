@@ -1,7 +1,3 @@
-> **Attention!** If you upgrade from 3.0.1 to 3.1.0 you need to re-enter all images
-> or manage image url in the database manually. The plugins find the image folder
-> automatically from ver. 3.1.0.
-
 Dynamic Featured Image enables the option to have MULTIPLE featured images within a post or page. This is especially helpful when you use other plugins, post thumbnails or sliders that use featured images. Why limit yourself to only one featured image if you can do awesome stuffs with multiple featured image? DFI allows you to add several number of featured images to each post and page that can be collected by the various theme functions.
 
 If you need to use multiple featured images or post thumbnails at any point then this plugin is exactly what you are looking for.
