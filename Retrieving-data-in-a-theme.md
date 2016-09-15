@@ -47,7 +47,7 @@ array
 
 ***
 
-#### Version 2.0.0 and above
+#### Version 2.0.0 and below
 
 * To get featured images of specific post
 
