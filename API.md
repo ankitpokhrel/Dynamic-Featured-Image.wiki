@@ -28,7 +28,7 @@ Gets attachment id of an image by its `URL`.
 
 **Usage**  
 ```
-$attachment_id = $dynamic_featured_image -> get_image_id( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+$attachment_id = $dynamic_featured_image->get_image_id( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 
 //returns attachment id for this image
 ```
@@ -44,7 +44,7 @@ Fetches the image thumbnail url of specific size.
 
 **Usage**  
 ```
-$thumbnail = $dynamic_featured_image -> get_image_thumb( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg", "thumbnail" ); 
+$thumbnail = $dynamic_featured_image->get_image_thumb( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg", "thumbnail" ); 
 
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
 ```
@@ -60,7 +60,7 @@ Fetches the image url of specific size by attachment id.
 
 **Usage**  
 ```
-$thumbnail = $dynamic_featured_image -> get_image_url( 57, "thumbnail" ); 
+$thumbnail = $dynamic_featured_image->get_image_url( 57, "thumbnail" ); 
 
 //output: http://example.com/wp/wp-content/uploads/2013/10/image-150x150.jpg
 ```
@@ -75,11 +75,11 @@ Fetches all attachment ids of the image attached to this particular post.
 
 **Usage**  
 ```
-$attachment_ids = $dynamic_featured_image -> get_post_attachment_ids( 57 ); 
+$attachment_ids = $dynamic_featured_image->get_post_attachment_ids( 57 ); 
 //output: array(0 => "5", 1 => "7")
 
 //You can get the attachment ids inside the post loop by using something like this
-$attachment_ids= $dynamic_featured_image -> get_post_attachment_ids( get_the_ID() ); 
+$attachment_ids= $dynamic_featured_image->get_post_attachment_ids( get_the_ID() ); 
 ```
 
 #### 5. is_attached( $attachment_id, $post_id )
@@ -93,7 +93,7 @@ Checks if the image is attached with the particular post.
 
 **Usage**  
 ```
-$dynamic_featured_image -> is_attached( 57, 7 ); 
+$dynamic_featured_image->is_attached( 57, 7 ); 
 
 //output: true
 ```
@@ -123,7 +123,7 @@ Fetches the title for particular image.
 
 **Usage**  
 ```
-$title = $dynamic_featured_image -> get_image_title( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+$title = $dynamic_featured_image->get_image_title( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 
 //Output: The image title
 ```
@@ -138,7 +138,7 @@ Fetches the title for particular image by attachment id.
 
 **Usage**  
 ```
-$title = $dynamic_featured_image -> get_image_title_by_id( 57 ); 
+$title = $dynamic_featured_image->get_image_title_by_id( 57 ); 
 
 //Output: The image title
 ```
@@ -153,7 +153,7 @@ Fetches the alternate text for particular image.
 
 **Usage**  
 ```
-$alt = $dynamic_featured_image -> get_image_alt( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+$alt = $dynamic_featured_image->get_image_alt( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 
 //Output: The image alternate text
 ```
@@ -168,7 +168,7 @@ Fetches the alternate text for particular image by attachment id.
 
 **Usage**  
 ```
-$alt = $dynamic_featured_image -> get_image_alt_by_id( 57 ); 
+$alt = $dynamic_featured_image->get_image_alt_by_id( 57 ); 
 
 //Output: The image alternate text
 ```
@@ -183,7 +183,7 @@ Fetches the caption for particular image.
 
 **Usage**  
 ```
-$caption = $dynamic_featured_image -> get_image_caption( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+$caption = $dynamic_featured_image->get_image_caption( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 
 //Output: The image caption
 ```
@@ -198,7 +198,7 @@ Fetches the caption for particular image by attachment id.
 
 **Usage**  
 ```
-$caption = $dynamic_featured_image -> get_image_caption_by_id( 57 ); 
+$caption = $dynamic_featured_image->get_image_caption_by_id( 57 ); 
 
 //Output: The image caption
 ```
@@ -213,7 +213,7 @@ Fetches the caption for particular image.
 
 **Usage**  
 ```
-$description = $dynamic_featured_image -> get_image_description( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
+$description = $dynamic_featured_image->get_image_description( "http://example.com/wp/wp-content/uploads/2013/10/image.jpg" ); 
 
 //Output: The image description
 ```
@@ -228,7 +228,7 @@ Fetches the caption for particular image by attachment id.
 
 **Usage**  
 ```
-$description = $dynamic_featured_image -> get_image_description_by_id( 57 ); 
+$description = $dynamic_featured_image->get_image_description_by_id( 57 ); 
 
 //Output: The image description
 ```
@@ -261,7 +261,7 @@ Fetches link to image of a given attachment.
 **Usage**  
 ```
 //get all featured image from 5th post
-$nth_image = $dynamic_featured_image -> get_all_featured_images( 5 );
+$nth_image = $dynamic_featured_image->get_all_featured_images( 5 );
  
 //Output: Array with image data
 ```
