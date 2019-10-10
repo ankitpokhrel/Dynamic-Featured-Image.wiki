@@ -14,7 +14,8 @@
 13. [get_image_description_by_id( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#wiki-13-get_image_description_by_id-attachment_id-)
 14. [get_nth_featured_image( $position, $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#wiki-14-get_nth_featured_image-position-post_id--null-)
 15. [get_all_featured_images( $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#15-get_all_featured_images-post_id-)
-16. [get_link_to_image( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#16-get_link_to_image-attachment_id-)
+16. [get_featured_images( $post_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#16-get_featured_images-post_id-)
+17. [get_link_to_image( $attachment_id )](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#17-get_link_to_image-attachment_id-)
 
 ***
 
@@ -243,28 +244,36 @@ Fetches information of nth featured image of a particular post.
 > This function returns `image data` (_Array_) on success and `null` on failure.
 
 #### 15. get_all_featured_images( $post_id )
-Fetches all featured image including the default WordPress one from particular post.
+Fetches all featured images including the default WordPress one from particular post.
 
 **Params**  
 * $post_id (_Integer_) - `id` of the post to fetch the information from.
 
 > This function returns `image data` (_Array_) on success and `empty array` on failure.
 
-#### 16. get_link_to_image( $attachment_id )
+**Usage**  
+```
+//get all featured images from 5th post
+$all_images = $dynamic_featured_image->get_all_featured_images( 5 );
+ 
+//Output: Array with image data
+```
+
+#### 16. get_featured_images( $post_id )
+Fetches only featured images from particular post. Use [get_all_featured_images()](https://github.com/ankitpokhrel/Dynamic-Featured-Image/wiki/API#15-get_all_featured_images-post_id-) to include the default WordPress image too.
+
+**Params**  
+* $post_id (_Integer_) - `id` of the post to fetch the information from.
+
+> This function returns `image data` (_Array_) on success and `empty array` on failure.
+
+#### 17. get_link_to_image( $attachment_id )
 Fetches link to image of a given attachment.
 
 **Params**  
 * $attachment_id (_Integer_) - `attachment_id` of the media to fetch the information from.
 
 > This function returns `image data` (_String_) on success and `empty array` on failure.
-
-**Usage**  
-```
-//get all featured image from 5th post
-$nth_image = $dynamic_featured_image->get_all_featured_images( 5 );
- 
-//Output: Array with image data
-```
 
 ### Links
 * [Home](/ankitpokhrel/Dynamic-Featured-Image/wiki/Ver.-3)
